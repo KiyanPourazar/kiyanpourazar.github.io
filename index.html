@@ -1,206 +1,163 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kiyan Pourazar</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="Kiyan Pourazar — Backend Developer specializing in Go, Python, REST APIs, and distributed systems.">
+  <title>Kiyan Pourazar — Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header>
-    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">🌙</button>
-    <div class="avatar"></div>
-    <div class="info">
-      <h1>Kiyan Pourazar</h1>
-      <div>Computer Engineering</div>
-      <div>Amirkabir University of Technology</div>
+<header class="topbar"><div class="wrap"><nav>
+  <a class="brand" href="#home">KP<span>.</span></a>
+  <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#experience">EXPERIENCE</a><a href="#education">EDUCATION</a>
+    <div class="theme-switcher" role="group" aria-label="Theme mode">
+      <button class="theme-btn" type="button" data-theme="light" aria-pressed="false" title="Light theme">☼ LIGHT</button>
+      <button class="theme-btn" type="button" data-theme="dark" aria-pressed="false" title="Dark theme">☾ DARK</button>
+      <button class="theme-btn active" type="button" data-theme="auto" aria-pressed="true" title="System theme">◐ AUTO</button>
     </div>
-    <div class="socials">
-      <a href="https://www.linkedin.com/in/kiyanpourazar" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-      </a>
-      <a href="https://t.me/KiyanPourazar" target="_blank">
-        <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-      </a>
-      <a href="mailto:kiyanpourazar@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-      </a>      
-      <a href="https://x.com/iiiKiyan" target="_blank">
-        <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-      </a>
-      <a href="https://www.instagram.com/kiyan.pourazar" target="_blank">
-        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-      </a>
-      <a href="https://github.com/kiyanpourazar" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-      </a>
+    <a class="nav-cta" href="#contact">LET'S TALK ↗</a>
+  </div>
+</nav></div></header>
+<main id="home">
+  <div class="wrap hero">
+    <div class="reveal">
+      <div class="avatar-wrap">
+        <img class="avatar" src="./photos/profile.png" alt="Kiyan Pourazar" onerror="this.style.display='none'">
+        <div class="eyebrow">Backend developer · Tehran, Iran</div>
+      </div>
+      <h1>Kiyan<br><span class="outline">Pourazar.</span></h1>
+      <p>I build backend systems, APIs, and real-time services. Focused on <strong>Go, Python, and distributed systems</strong> — with a strong interest in backend architecture, networking, and application security.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work <span>↘</span></a>
+        <a class="btn secondary" href="mailto:kiyanpourazar@gmail.com">Get in touch ↗</a>
+      </div>
     </div>
-  </header>
+    <div class="hero-card reveal">
+      <div class="terminal-head"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>kiyan@backend:~</span></div>
+      <div class="code"><span class="dim">$</span> <span class="green">whoami</span>
+Kiyan Pourazar
 
-  <nav>
-    <button onclick="showTab('home')" id="btn-home" class="active" aria-pressed="true">Home</button>
-    <button onclick="showTab('projects')" id="btn-projects">Projects</button>
-    <button onclick="showTab('experiences')" id="btn-experiences">Experiences</button>
-  </nav>
-  
-  <main class="content">
-    <section id="home" class="active">
-      <div class="card">
-        <h2>About Me</h2>
-        <p>
-        Hi! I'm Kiyan — a curious mind with a passion for learning and exploring new things. I'm Studying Computer Engineering Student at Amirkabir University of Technology (Tehran Polytechnic). 
-        I'm into music and play the guitar in my free time.
-        I'm also a swimmer and enjoy staying active. I have a deep interest in cars, hardware, networking, and artificial intelligence.
-        I love diving into tech topics and constantly expanding my knowledge. Whether it's building something from scratch or understanding how systems work,
-        I'm always up for the challenge. I'm always looking to grow, learn, and connect with like-minded people.
-        </p>
-      </div>
-      <div class="card">
-        <h2>Skills</h2>
-        <div class="skills-list">
-          <span>Python</span><span>Java</span><span>C</span><span>HTML & CSS</span><span>React</span><span>Linux</span><span>Git</span><span>Docker</span><span>MATLAB</span><span>PowerPoint</span><span>Photoshop</span><span>PostgreSQL</span><span>Wireshark</span><span>Microsoft Word</span><span>AutoCAD</span><span>Go</span><span>Kubernetes</span><span>Excel</span>
-        </div>
-      </div>
-    </section>
+<span class="dim">$</span> <span class="green">focus --current</span>
+<span class="blue">Go</span> · Python · REST APIs
+Distributed Systems · Security
 
+<span class="dim">$</span> <span class="green">building</span>
+Evolutionary API Fuzzer
+<span class="dim"># detecting BOLA vulnerabilities</span>
 
-    <section id="projects">
-      <div class="card">
-        <h2>Projects</h2>
-
-        <div class="projects-item">
-          <img src="Photos/online-shop.png" alt="Online-Shop">
-          <div>
-            <strong>Online Shop</strong><br>
-            <small>Winter 2025 | 1 week</small><br>
-            I Designed my own online shop for car selling.
-          </div>
-        </div>
-
-        <div class="projects-item">
-          <img src="https://static.vecteezy.com/system/resources/previews/021/944/628/non_2x/bank-logo-or-icon-design-on-white-background-illustration-vector.jpg" alt="Bank Project Photo">
-          <div>
-            <strong>Bank System</strong><br>
-            <small>2025 - 2025 | 1 week</small><br>
-            Complete system for banks - final project of Database.
-          </div>
-        </div>
-
-        <div class="projects-item">
-          <img src="https://samad.aut.ac.ir/styles/newui/images/logo.png" alt="University gym and food auto reservation">
-          <div>
-            <strong>University gym and food robot</strong><br>
-            <small>2024 - 2024 | 2 days</small><br>
-            Robot that can sign up university samad gym times.
-          </div>
-        </div>
-
-        <div class="projects-item">
-          <img src="https://seeklogo.com/images/T/twitter-icon-square-logo-108D17D373-seeklogo.com.png" alt="Twitter app project">
-          <div>
-            <strong>Twitter</strong><br>
-            <small>2023 - 2023 | 1 month</small><br>
-            Final project of Advanced Programming.
-          </div>
-        </div>
-
-        <div class="projects-item">
-          <img src="https://www.creativefabrica.com/wp-content/uploads/2020/02/11/Food-Logo-Graphics-1-71-580x386.jpg" alt="online system for university cafeteria project">
-          <div>
-            <strong>online system for university cafeteria</strong><br>
-            <small>2022 - 2022 | 1 month</small><br>
-            Final project of Basic Programming.
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="experiences">
-      <div class="card">
-        <h2>Experiences</h2>
-        <div class="experience-item">
-          <img src="Photos/LinuxFest.JPG" alt="LinuxFest event logo">
-          <div>
-            <strong>LinuxFest Executive Team</strong><br>
-            <small>2025 - 2025 | 1 month</small><br>
-            Presenting the LinuxFest at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="Photos/AAISS.JPG" alt="AAISS event logo">
-          <div>
-            <strong>AAISS Presenter </strong><br>
-            <small>2025 - 2025 | 1 month</small><br>
-            Presenting the Amirkabir Artificial Intelligence Student Summit at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="Photos/Emit.JPG" alt="Emit event logo">
-          <div>
-            <strong>Emit Executive Team</strong><br>
-            <small>2025 - 2025 | 1 month</small><br>
-            Presenting the Emit at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="Photos/ACPC.jpeg" alt="ACPC event logo">
-          <div>
-            <strong>ACPC Executive Head</strong><br>
-            <small>2024 - 2025 | 6 month</small><br>
-            Holding the ACPC International Competition at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="Photos/AAISS.JPG" alt="AAISS event logo">
-          <div>
-            <strong>AAISS Presenter </strong><br>
-            <small>2024 - 2024 | 1 month</small><br>
-            Presenting the Amirkabir Artificial Intelligence Student Summit at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="Photos/ACPC.jpeg" alt="ACPC event logo">
-          <div>
-            <strong>ACPC Support and Executive Team</strong><br>
-            <small>2023 - 2023 | 2 month</small><br>
-            Presenting the ACPC International Competition at Amirkabir University.
-          </div>
-        </div>
-
-        <div class="experience-item">
-          <img src="https://aut.ac.ir/templates/tmpl_modern01/images/logo_fa.png" alt="AUT B.Sc logo">
-          <div>
-            <strong>Amirkabir University of Technology (Tehran Polytechnic)</strong><br>
-            <small>2022 - Present</small><br>
-            Studying B.Sc Computer Engineering.
-          </div>
-        </div>
-
-      </div>
-    </section>
+<span class="dim">$</span> <span class="green">docker compose up</span>
+<span class="blue">✓</span> services running</div>
+      <div class="status"><i class="pulse"></i> OPEN TO BACKEND OPPORTUNITIES</div>
+    </div>
   </div>
 
-  <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      html.setAttribute('data-theme', current === 'light' ? 'dark' : 'light');
-      document.querySelector('.theme-toggle').textContent = current === 'light' ? '☀️' : '🌙';
-    }
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">01 / A little about me</div><h2>Engineering the<br>things behind the screen.</h2></div><p class="section-note">A backend-focused computer engineering student who enjoys turning complex problems into reliable software.</p></div>
+    <div class="about-grid">
+      <div class="about-copy">I'm a backend developer and Computer Engineering student at <strong>Amirkabir University of Technology</strong>. My work spans REST API development, real-time applications, database-driven platforms, and containerized services.<br><br>I'm especially interested in <strong>backend architecture, networking, distributed systems, and application security</strong>. I enjoy learning by building — from automation tools to real-time monitoring systems and security research prototypes.</div>
+      <div class="facts">
+        <div class="fact"><b>Go & Python</b><span>PRIMARY LANGUAGES</span></div>
+        <div class="fact"><b>REST / WebSockets</b><span>BACKEND SYSTEMS</span></div>
+        <div class="fact"><b>AUT</b><span>COMPUTER ENGINEERING</span></div>
+        <div class="fact"><b>2026 — Now</b><span>API SECURITY RESEARCH</span></div>
+      </div>
+    </div>
+  </div></section>
 
-    function showTab(id) {
-      document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
-      document.getElementById(id).classList.add('active');
-      document.querySelectorAll('nav button').forEach(btn => btn.classList.remove('active'));
-      document.getElementById('btn-' + id).classList.add('active');
-    }
-  </script>
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">02 / Toolbox</div><h2>Tools of the trade.</h2></div><p class="section-note">Technologies used across academic work, personal projects, and hands-on development.</p></div>
+    <div class="skills">
+      <div class="skill"><h3>Languages</h3><div class="chips"><span class="tag">Go</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C / C++</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span></div></div>
+      <div class="skill"><h3>Backend & Frameworks</h3><div class="chips"><span class="tag">Django</span><span class="tag">Flask</span><span class="tag">REST APIs</span><span class="tag">WebSockets</span><span class="tag">ORM</span><span class="tag">Ktor</span></div></div>
+      <div class="skill"><h3>Databases</h3><div class="chips"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">H2</span><span class="tag">SQL</span></div></div>
+      <div class="skill"><h3>Infrastructure</h3><div class="chips"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Kubernetes · Basic</span><span class="tag">Linux</span><span class="tag">Git</span><span class="tag">CI/CD</span></div></div>
+      <div class="skill"><h3>Monitoring & Testing</h3><div class="chips"><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Selenium</span><span class="tag">Wireshark</span></div></div>
+      <div class="skill"><h3>Frontend & AI Tools</h3><div class="chips"><span class="tag">React</span><span class="tag">Bootstrap</span><span class="tag">ChatGPT</span><span class="tag">Claude</span><span class="tag">Gemini</span><span class="tag">Cursor</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Things I've built.</h2></div><p class="section-note">A selection of backend, full-stack, real-time, and automation projects.</p></div>
+    <div class="projects">
+      <article class="project featured"><div class="project-top"><span>01 — CURRENT RESEARCH</span><span>⌁</span></div><h3>Evolutionary Intelligent API Fuzzer</h3><p>Designing an intelligent fuzzing framework to detect Broken Object Level Authorization (BOLA) vulnerabilities in REST APIs. Applying evolutionary algorithms to generate and prioritize test cases, then analyzing API responses and object-level access behavior to identify authorization inconsistencies.</p><div class="chips"><span class="tag">API Security</span><span class="tag">Evolutionary Algorithms</span><span class="tag">REST APIs</span><span class="tag">Grey-box Fuzzing</span></div></article>
+      <article class="project"><div class="project-top"><span>02 — REAL-TIME SYSTEM</span><span>↗</span></div><h3>Cryptocurrency Arbitrage Monitor</h3><p>A real-time service that tracks Wallex and Nobitex prices, detects arbitrage opportunities against a configurable threshold, and sends Telegram alerts. Containerized and instrumented with Prometheus and Grafana.</p><div class="chips"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Docker</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div></article>
+      <article class="project"><div class="project-top"><span>03 — FULL-STACK</span><span>↗</span></div><h3>Django E-Commerce Platform</h3><p>Built an e-commerce platform from scratch with user registration and authentication, product catalog, shopping cart, order management, database models, backend logic, and a responsive admin experience.</p><div class="chips"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span></div></article>
+      <article class="project"><div class="project-top"><span>04 — REAL-TIME BACKEND</span><span>↗</span></div><h3>Nava — Music & Social Platform</h3><p>Engineered a standalone Kotlin/Ktor backend with JWT authentication and an Audius catalog proxy. Built real-time chat, read receipts, and typing indicators using WebSockets.</p><div class="chips"><span class="tag">Kotlin</span><span class="tag">Ktor</span><span class="tag">WebSockets</span><span class="tag">JWT</span><span class="tag">H2</span></div></article>
+      <article class="project"><div class="project-top"><span>05 — WEB APPLICATION</span><span>↗</span></div><h3>Django Blog Platform</h3><p>Feature-rich blog backend with authentication, categories, tags, filtering, sorting, pagination, comments, CAPTCHA-protected contact form, newsletter subscriptions, and Django Admin management.</p><div class="chips"><span class="tag">Django</span><span class="tag">SQLite</span><span class="tag">Bootstrap</span></div></article>
+      <article class="project"><div class="project-top"><span>06 — MARKETPLACE</span><span>↗</span></div><h3>Digital Products Marketplace</h3><p>A Django marketplace for digital goods, organized into dedicated apps for media, payments, subscriptions, and users, with secure payment processing and automated file delivery.</p><div class="chips"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Payments</span></div></article>
+      <article class="project"><div class="project-top"><span>07 — AUTOMATION</span><span>↗</span></div><h3>Selenium Automation Bots</h3><p>Three automation tools covering university course registration, retail purchasing workflows (login, stock checks, checkout), and government license-plate appointment booking.</p><div class="chips"><span class="tag">Python</span><span class="tag">Selenium</span><span class="tag">Automation</span></div></article>
+      <article class="project"><div class="project-top"><span>08 — MORE PROJECTS</span><span>＋</span></div><h3>More experiments & builds</h3><p>React e-commerce website, Django social media platform, Java/JavaFX Twitter clone, Python/PostgreSQL banking backend, personal portfolio, and a C/SQL cafeteria reservation app.</p><div class="chips"><span class="tag">React</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C</span><span class="tag">SQL</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">04 / Experience</div><h2>Where I've contributed.</h2></div></div>
+    <div class="timeline">
+      <div class="role"><div class="role-head"><h3>Bachelor's Thesis — Evolutionary Intelligent API Fuzzer</h3><time>2026 — PRESENT</time></div><div class="place">Amirkabir University of Technology · Tehran, Iran</div><p>Designing and implementing an intelligent fuzzer for BOLA vulnerability detection in REST APIs. Researching grey-box and intelligent fuzzing techniques, and applying evolutionary algorithms to improve test-case generation and prioritization.</p></div>
+      <div class="role"><div class="role-head"><h3>Teaching Assistant</h3><time>2023 — PRESENT</time></div><div class="place">Amirkabir University of Technology · Tehran, Iran</div><p>Supported instruction and graded coursework across Cloud Computing, Software, Data Mining, Mobile Programming (Android), Database, Computer Networking, Algorithm Design, and Data Structures.</p></div>
+      <div class="role"><div class="role-head"><h3>Event Organizer — Scientific Association Competitions</h3><time>2023 — 2025</time></div><div class="place">Amirkabir University of Technology</div><p>Organized and supported university events including LinuxFest, AAISS, Emit, and ACPC.</p></div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">05 / Education & credentials</div><h2>Learning never ships.</h2></div></div>
+    <div class="edu-grid">
+      <div class="edu"><div class="date">SEP 2022 — PRESENT</div><h3>B.Sc. in Computer Engineering</h3><p>Amirkabir University of Technology (AUT) · Tehran, Iran</p></div>
+      <div class="edu"><div class="date">SEP 2019 — JUN 2022</div><h3>High School Diploma</h3><p>Mathematics & Physics · Grade: 19.39/20</p></div>
+    </div>
+    <div class="certs"><span>Backend Development with Django · 2026</span><span>GoLang Complete Guide · 2026</span><span>Network Principles · 2026</span><span>Introductory Python Programming · 2020</span></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact reveal">
+    <div class="eyebrow">06 / Get in touch</div><h2>Have a backend challenge in mind?</h2>
+    <p>I'm interested in backend engineering opportunities and conversations about APIs, distributed systems, and application security.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:kiyanpourazar@gmail.com">Email me ↗</a>
+      <a class="btn secondary" href="https://github.com/kiyanpourazar" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a class="btn secondary" href="https://linkedin.com/in/kiyanpourazar" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> KIYAN POURAZAR</span><span>DESIGNED & BUILT WITH CARE · TEHRAN, IRAN</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script>
+  const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+
+  const themeBtns=document.querySelectorAll('.theme-btn');
+  const mediaQuery=window.matchMedia('(prefers-color-scheme: light)');
+  const themeMeta=document.querySelector('meta[name="theme-color"]');
+  let currentMode=localStorage.getItem('kiyan-portfolio-theme')||'auto';
+  if(!['light','dark','auto'].includes(currentMode)) currentMode='auto';
+
+  function applyTheme(mode){
+    currentMode=mode;
+    localStorage.setItem('kiyan-portfolio-theme',mode);
+    const useLight=mode==='light'||(mode==='auto'&&mediaQuery.matches);
+    document.documentElement.classList.toggle('light-theme',useLight);
+    document.documentElement.dataset.theme=mode;
+    if(themeMeta) themeMeta.setAttribute('content',useLight?'#f4f7fb':'#090d16');
+    themeBtns.forEach(btn=>{
+      const active=btn.dataset.theme===mode;
+      btn.classList.toggle('active',active);
+      btn.setAttribute('aria-pressed',String(active));
+    });
+  }
+
+  themeBtns.forEach(btn=>btn.addEventListener('click',()=>applyTheme(btn.dataset.theme)));
+  mediaQuery.addEventListener('change',()=>{if(currentMode==='auto') applyTheme('auto');});
+  applyTheme(currentMode);
+
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
 </body>
 </html>
